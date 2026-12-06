@@ -1,5 +1,7 @@
 # CampusFlow — Technical Support Ticket Manager
 
+[![CI](https://github.com/wib3/campusflow-roland/actions/workflows/ci.yml/badge.svg)](https://github.com/wib3/campusflow-roland/actions/workflows/ci.yml)
+
 CampusFlow is a Python command-line helpdesk ticket management system designed for campus technical support teams to record issues, automatically calculate priority, assign responsibility, track resolution workflows, and report metrics.
 
 ## Engineering Team
